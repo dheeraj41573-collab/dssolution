@@ -46,7 +46,6 @@ const SHOWCASE = [
     "Logistics Website",
     "T",
     "web",
-    "https://mnmovers.ca",
     "/portfolio/website/MN%20Movers.png",
   ],
   [
@@ -55,7 +54,6 @@ const SHOWCASE = [
     "Exterior Design Website",
     "R",
     "web",
-    "https://raiexterior.ca",
     "/portfolio/website/raiexterior.png",
   ],
   
@@ -75,7 +73,6 @@ const SHOWCASE = [
     "Water & Hydration Website",
     "W",
     "web",
-    "https://www.waterh.com",
     "/portfolio/website/waterh.png",
   ],
   [
@@ -84,7 +81,6 @@ const SHOWCASE = [
     "Fine Jewellery Website",
     "J",
     "web",
-    "https://www.ourosjewels.com",
     "/portfolio/website/ourosjewels.png",
   ],
   [
@@ -93,7 +89,6 @@ const SHOWCASE = [
     "Travel SEO & Growth",
     "T",
     "seo",
-    "https://airfaretravelinfo.com",
     "/portfolio/seo/Airfare-travel.png",
   ],
   
@@ -103,7 +98,6 @@ const SHOWCASE = [
     "Technology SEO & Growth",
     "T",
     "seo",
-    "https://www.netsmartz.com/",
     "/portfolio/seo/Netsmats.png",
   ],
   [
@@ -112,7 +106,6 @@ const SHOWCASE = [
     "Graphic Design SEO & Growth",
     "T",
     "seo",
-    "https://www.trinitygraphics.com/",
     "/portfolio/seo/Trinity.png",
   ],
   [
@@ -121,7 +114,6 @@ const SHOWCASE = [
     "SEO & Growth",
     "T",
     "seo",
-    "https://greaterpublicstudio.com/",
     "/portfolio/seo/GPS.png",
   ],
   [
@@ -130,7 +122,6 @@ const SHOWCASE = [
     "Healthcare SEO & Growth",
     "W",
     "seo",
-    "https://www.sanifyhealthcare.com/",
     "/portfolio/seo/sanifyhealthcare.png",
   ],
   
@@ -140,7 +131,6 @@ const SHOWCASE = [
     "Wellness Website",
     "W",
     "web",
-    "https://www.debras.com.au",
     "/portfolio/website/debras.png",
   ],
   
@@ -150,7 +140,6 @@ const SHOWCASE = [
     "Health & Wellness Website",
     "W",
     "web",
-    "https://healthyhippo.ca",
     "/portfolio/website/healthyhippo.png",
   ],
   [
@@ -159,7 +148,6 @@ const SHOWCASE = [
     "Beauty & Wellness Website",
     "W",
     "web",
-    "https://myallurespa.com",
     "/portfolio/website/myallurespa.png",
   ],
   [
@@ -168,7 +156,6 @@ const SHOWCASE = [
     "Personal Wellness Website",
     "W",
     "web",
-    "https://eroticgel.com",
     "/portfolio/website/eroticgel.png",
   ],
   [
@@ -177,7 +164,6 @@ const SHOWCASE = [
     "Fitness & Apparel Website",
     "W",
     "web",
-    "https://selfmadeathletes.com",
     "/portfolio/website/selfmadeathletes.png",
   ],
   [
@@ -186,7 +172,6 @@ const SHOWCASE = [
     "Yacht Services Website",
     "T",
     "web",
-    "https://yachtgurus.us",
     "/portfolio/website/yachtgurus.png",
   ],
   [
@@ -195,7 +180,6 @@ const SHOWCASE = [
     "Automotive Website",
     "T",
     "web",
-    "https://www.carbonfactory.co.uk",
     "/portfolio/website/carbonfactory.png",
   ],
   [
@@ -204,7 +188,6 @@ const SHOWCASE = [
     "Food & FMCG Website",
     "F",
     "web",
-    "https://www.bulkbeefjerky.com",
     "/portfolio/website/bulkbeefjerky.png",
   ],
   [
@@ -213,7 +196,6 @@ const SHOWCASE = [
     "Personal Care Website",
     "W",
     "web",
-    "https://hellotushy.com",
     "/portfolio/website/hellotushy.png",
   ],
   [
@@ -245,7 +227,6 @@ const SHOWCASE = [
     "Local SEO & Ranking",
     "R",
     "seo",
-    "https://www.neo-homes.com",
     "/portfolio/seo/neo-homes.png",
   ],
 ].map(([id, name, summary, cat, type, url, image]) => ({
