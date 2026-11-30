@@ -66,7 +66,7 @@ const SHOWCASE = [
     "Digital Marketing Website",
     "F",
     "web",
-    "https://www.thedssolution.com",
+    null,
     "/portfolio/website/digitalsolution.png",
   ],
   [
@@ -222,7 +222,7 @@ const SHOWCASE = [
     "Travel & Tourism Website",
     "T",
     "web",
-    "https://airfaretravelinfo.com",
+    null,
     "/portfolio/seo/Airfare-travel.png",
   ],
     [
@@ -231,7 +231,7 @@ const SHOWCASE = [
     "SEO & Growth",
     "T",
     "seo",
-    "https://www.thedssolution.com",
+    null,
     "/portfolio/seo/digitalsolution.png",
   ],
   ["a-01", "FitTrack", "Fitness Tracking App", "W", "app"],
@@ -245,17 +245,16 @@ const SHOWCASE = [
     "Local SEO & Ranking",
     "R",
     "seo",
-     null,
+    null,
     "/portfolio/seo/neo-homes.png",
   ],
-].map(([id, name, summary, cat, type, image]) => ({
+].map(([id, name, summary, cat, type, , image]) => ({
   id,
   no: id.toUpperCase(),
   name,
   summary,
   cat,
   type,
-  url,
   image,
 }));
 
@@ -600,12 +599,9 @@ export default function PortfolioGallery() {
             {visible.map((project, index) => {
               if (project.type === "ads") {
                 return (
-                  <button
+                  <div
                     className={`${styles.card} ${styles.adsCard}`}
                     key={project.id}
-                    type="button"
-                    aria-label={`Preview ${project.name} ads`}
-                    onClick={() => openProject(project.id)}
                     style={{ "--i": index % 12 }}
                   >
                     <span className={styles.adsHeading}>
@@ -621,7 +617,7 @@ export default function PortfolioGallery() {
                         className={styles.adsImageContent}
                       />
                     </span>
-                  </button>
+                  </div>
                 );
               }
 
@@ -634,7 +630,7 @@ export default function PortfolioGallery() {
                         alt={`${project.name} ${project.type === "seo" ? "SEO results" : "website"} preview`}
                         fill
                         sizes="(max-width: 860px) 100vw, (max-width: 1060px) 90vw, 760px"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                        className="object-cover"
                       />
                     </div>
                   ) : (
@@ -653,27 +649,23 @@ export default function PortfolioGallery() {
                       <div className={styles.nm}>{project.name}</div>
                       <div className={styles.tg}>{project.summary}</div>
                     </div>
-                    <span className={styles.arr}>→</span>
                   </div>
                 </>
               );
-              const className = `${styles.card} group`;
+              const className = styles.card;
               const style = {
                 "--i": index % 12,
                 "--c": COL[project.cat],
               };
 
               return (
-                <Link
+                <div
                   className={className}
-                  href={`#${project.id}`}
                   key={project.id}
-                  scroll={false}
                   style={style}
-                  onClick={() => openProject(project.id)}
                 >
                   {cardContent}
-                </Link>
+                </div>
               );
             })}
           </div>
