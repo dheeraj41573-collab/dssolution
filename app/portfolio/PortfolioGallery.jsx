@@ -46,6 +46,7 @@ const SHOWCASE = [
     "Logistics Website",
     "T",
     "web",
+    null,
     "/portfolio/website/MN%20Movers.png",
   ],
   [
@@ -54,6 +55,7 @@ const SHOWCASE = [
     "Exterior Design Website",
     "R",
     "web",
+    null,
     "/portfolio/website/raiexterior.png",
   ],
   
@@ -73,6 +75,7 @@ const SHOWCASE = [
     "Water & Hydration Website",
     "W",
     "web",
+    null,
     "/portfolio/website/waterh.png",
   ],
   [
@@ -81,6 +84,7 @@ const SHOWCASE = [
     "Fine Jewellery Website",
     "J",
     "web",
+    null,
     "/portfolio/website/ourosjewels.png",
   ],
   [
@@ -89,6 +93,7 @@ const SHOWCASE = [
     "Travel SEO & Growth",
     "T",
     "seo",
+    null,
     "/portfolio/seo/Airfare-travel.png",
   ],
   
@@ -98,6 +103,7 @@ const SHOWCASE = [
     "Technology SEO & Growth",
     "T",
     "seo",
+    null,
     "/portfolio/seo/Netsmats.png",
   ],
   [
@@ -106,6 +112,7 @@ const SHOWCASE = [
     "Graphic Design SEO & Growth",
     "T",
     "seo",
+    null,
     "/portfolio/seo/Trinity.png",
   ],
   [
@@ -114,6 +121,7 @@ const SHOWCASE = [
     "SEO & Growth",
     "T",
     "seo",
+    null,
     "/portfolio/seo/GPS.png",
   ],
   [
@@ -122,6 +130,7 @@ const SHOWCASE = [
     "Healthcare SEO & Growth",
     "W",
     "seo",
+    null,
     "/portfolio/seo/sanifyhealthcare.png",
   ],
   
@@ -131,6 +140,7 @@ const SHOWCASE = [
     "Wellness Website",
     "W",
     "web",
+    null,
     "/portfolio/website/debras.png",
   ],
   
@@ -140,6 +150,7 @@ const SHOWCASE = [
     "Health & Wellness Website",
     "W",
     "web",
+    null,
     "/portfolio/website/healthyhippo.png",
   ],
   [
@@ -148,6 +159,7 @@ const SHOWCASE = [
     "Beauty & Wellness Website",
     "W",
     "web",
+    null,
     "/portfolio/website/myallurespa.png",
   ],
   [
@@ -156,6 +168,7 @@ const SHOWCASE = [
     "Personal Wellness Website",
     "W",
     "web",
+    null,
     "/portfolio/website/eroticgel.png",
   ],
   [
@@ -164,6 +177,7 @@ const SHOWCASE = [
     "Fitness & Apparel Website",
     "W",
     "web",
+    null,
     "/portfolio/website/selfmadeathletes.png",
   ],
   [
@@ -172,6 +186,7 @@ const SHOWCASE = [
     "Yacht Services Website",
     "T",
     "web",
+    null,
     "/portfolio/website/yachtgurus.png",
   ],
   [
@@ -180,6 +195,7 @@ const SHOWCASE = [
     "Automotive Website",
     "T",
     "web",
+    null,
     "/portfolio/website/carbonfactory.png",
   ],
   [
@@ -188,6 +204,7 @@ const SHOWCASE = [
     "Food & FMCG Website",
     "F",
     "web",
+    null,
     "/portfolio/website/bulkbeefjerky.png",
   ],
   [
@@ -196,6 +213,7 @@ const SHOWCASE = [
     "Personal Care Website",
     "W",
     "web",
+    null,
     "/portfolio/website/hellotushy.png",
   ],
   [
@@ -227,9 +245,10 @@ const SHOWCASE = [
     "Local SEO & Ranking",
     "R",
     "seo",
+     null,
     "/portfolio/seo/neo-homes.png",
   ],
-].map(([id, name, summary, cat, type, url, image]) => ({
+].map(([id, name, summary, cat, type, image]) => ({
   id,
   no: id.toUpperCase(),
   name,
@@ -618,21 +637,6 @@ export default function PortfolioGallery() {
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
-                  ) : project.url ? (
-                    <div
-                      className="relative flex aspect-[3/2] w-full flex-col justify-between overflow-hidden rounded-2xl p-5 text-white"
-                      style={{
-                        background: `linear-gradient(135deg, ${COL[project.cat]}, #172033)`,
-                      }}
-                    >
-                      <span className="text-xs font-semibold tracking-[0.16em] text-white/75 uppercase">
-                        Website preview
-                      </span>
-                      <span className="text-2xl font-bold">{project.name}</span>
-                      <span className="text-xs text-white/75">
-                        {project.url.replace(/^https?:\/\//, "")}
-                      </span>
-                    </div>
                   ) : (
                     <div
                       className={styles.tile}
@@ -659,19 +663,7 @@ export default function PortfolioGallery() {
                 "--c": COL[project.cat],
               };
 
-              return project.url ? (
-                <a
-                  className={className}
-                  href={project.url}
-                  key={project.id}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Visit ${project.name} website (opens in a new tab)`}
-                  style={style}
-                >
-                  {cardContent}
-                </a>
-              ) : (
+              return (
                 <Link
                   className={className}
                   href={`#${project.id}`}
